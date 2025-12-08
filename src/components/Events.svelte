@@ -26,14 +26,14 @@
             <h1 class="display-5 mb-5">Our Social & Professional Events Gallery</h1>
         </div>
         <div class="tab-class text-center">
-            <ul class="nav nav-pills d-inline-flex justify-content-center mb-5 wow bounceInUp" data-wow-delay="0.1s">
+            <ul class="nav nav-pills mb-5 wow bounceInUp" data-wow-delay="0.1s">
                 <li class="nav-item p-2">
                     <button
                         onclick={() => (current = "All")}
                         class:activebutton={current == "All"}
                         class="d-flex mx-2 py-2 border border-primary bg-light rounded-pill active"
                         data-bs-toggle="pill">
-                        <span class="text-dark" style="width: 150px;">All Events</span>
+                        <span class="text-dark">TOUS</span>
                     </button>
                 </li>
                 <li class="nav-item p-2">
@@ -42,7 +42,7 @@
                         class:activebutton={current == "mariage"}
                         class="d-flex py-2 mx-2 border border-primary bg-light rounded-pill"
                         data-bs-toggle="pill">
-                        <span class="text-dark" style="width: 150px;">Mariage</span>
+                        <span class="text-dark">Mariage</span>
                     </button>
                 </li>
                 <li class="nav-item p-2">
@@ -51,7 +51,7 @@
                         class:activebutton={current == "Corporate"}
                         class="d-flex mx-2 py-2 border border-primary bg-light rounded-pill"
                         data-bs-toggle="pill">
-                        <span class="text-dark" style="width: 150px;">Corporate</span>
+                        <span class="text-dark">Corporate</span>
                     </button>
                 </li>
                 <li class="nav-item p-2">
@@ -60,7 +60,7 @@
                         class:activebutton={current == "Cocktail"}
                         class="d-flex mx-2 py-2 border border-primary bg-light rounded-pill"
                         data-bs-toggle="pill">
-                        <span class="text-dark" style="width: 150px;">Cocktail</span>
+                        <span class="text-dark">Cocktail</span>
                     </button>
                 </li>
                 <li class="nav-item p-2">
@@ -69,7 +69,7 @@
                         class:activebutton={current == "Buffet"}
                         class="d-flex mx-2 py-2 border border-primary bg-light rounded-pill"
                         data-bs-toggle="pill">
-                        <span class="text-dark" style="width: 150px;">Buffet</span>
+                        <span class="text-dark">Buffet</span>
                     </button>
                 </li>
             </ul>
@@ -106,8 +106,23 @@
     .events-container img {
         width: 200px;
         border-radius: 10px;
+        margin: auto;
     }
     .activebutton {
         background-color: #d4a762 !important;
+    }
+
+    ul {
+        justify-content: center;
+    }
+
+    @media (max-width: 768px) {
+        .events-container img {
+            width: 100px;
+        }
+    }
+
+    button {
+        width: 100px;
     }
 </style>

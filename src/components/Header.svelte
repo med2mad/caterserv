@@ -69,9 +69,6 @@
 <!-- Hero End -->
 
 <style>
-    .diamond img {
-        transition: transform 0.5s ease;
-    }
     .wrapper {
         display: flex;
         flex-direction: column;
@@ -95,6 +92,7 @@
         justify-content: center;
         box-shadow: #d4a762 -4px 4px;
         border-radius: 10px;
+        transition: transform 0.3s ease;
     }
     .row1 {
         top: -90px;
@@ -111,7 +109,8 @@
         transform: rotate(-45deg);
         width: 180%;
     }
-    .diamond img:hover {
-        transform: scale(2) rotate(-45deg);
+    .diamond:hover {
+        transform: scale(1.5) rotate(45deg);
+        z-index: 9999;
     }
 </style>

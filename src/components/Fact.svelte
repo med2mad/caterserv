@@ -14,7 +14,7 @@
 
             <div class="col-lg-5 bounceInUp">
                 <!-- svelte-ignore a11y_media_has_caption -->
-                <video style="box-sizing: content-box;" width="640" height="360" controls poster="caterserv.jpeg">
+                <video style="box-sizing: content-box;" width="330" height="260" controls poster="caterserv.jpeg">
                     <source src="/caterserv.mp4" type="video/mp4" />
                 </video>
             </div>

@@ -41,7 +41,7 @@
                         class:activebutton={current == "All"}
                         class="d-flex py-2 mx-2 border border-primary bg-white rounded-pill active"
                         data-bs-toggle="pill">
-                        <span class="text-dark" style="width: 150px;">ALL</span>
+                        <span class="text-dark" style="width: 150px;">TOUS</span>
                     </button>
                 </li>
                 <li class="nav-item p-2">
@@ -74,9 +74,9 @@
             </ul>
             <div class="tab-content">
                 <div id="tab-6" class="tab-pane fade show p-0 active">
-                    <div class="row g-4">
+                    <div class="row col-12 g-4">
                         {#each filtered() as item (item.image)}
-                            <div class="col-lg-4 wow bounceInUp" data-wow-delay="0.1s" animate:flip={{ duration: 300 }}>
+                            <div class="col-6 col-md-4 wow bounceInUp" data-wow-delay="0.1s" animate:flip={{ duration: 300 }}>
                                 <div class="menu-item d-flex align-items-center">
                                     <img style="width: 100px;height: 100px;" class="flex-shrink-0 img-fluid rounded-circle" src="img/{item.image}" alt="" />
                                     <div class="w-100 d-flex flex-column text-start ps-4">
@@ -99,5 +99,8 @@
 <style>
     .activebutton {
         background-color: #d4a762 !important;
+    }
+    .menu-item {
+        flex-wrap: wrap;
     }
 </style>
